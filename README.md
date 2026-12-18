@@ -390,3 +390,5 @@ resource "aws_lambda_function" "with_layers" {
 ---
 
 *Part of the [cloudless](https://github.com/ql4b/cloudless-api) ecosystem.*
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-lambda-function" width="1" height="1" alt="">
