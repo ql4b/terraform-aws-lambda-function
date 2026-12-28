@@ -125,7 +125,7 @@ variable "reserved_concurrent_executions" {
   default     = null
 
   validation {
-    condition     = var.reserved_concurrent_executions == null || var.reserved_concurrent_executions >= -1
+    condition     = coalesce(var.reserved_concurrent_executions, -1) >= -1
     error_message = "reserved_concurrent_executions must be null, -1 (unreserved), or a non-negative number."
   }
 }
